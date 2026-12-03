@@ -47,4 +47,11 @@ const catalogo = {
 
 const hoje = new Date();
 const incio = new Date(hoje.getFullYear(), hoje.getMonth() - config.meses + 1, 1);
-const meses = Array.from({ length: config.meses }, (_, i) 
+const meses = Array.from({ length: config.meses }, (_, i) => new Date(inicio.getFullYear(),inicio.getMonth() + i, 1));
+const sazional = [0.9, 0.8, 0.9, 1.0, 1.1, 1.0, 0.9, 0.9, 1.0, 1.1, 1.5, 1.9];
+const pesosMes = meses.map((m, i) => sazional[m.getMonth()] * (1+ i * 0.03));
+const somaPesos = pesosMes.reduce((a, b) => a + b, 0);
+
+function mesAleatorio() {
+    
+}
