@@ -53,5 +53,30 @@ const pesosMes = meses.map((m, i) => sazional[m.getMonth()] * (1+ i * 0.03));
 const somaPesos = pesosMes.reduce((a, b) => a + b, 0);
 
 function mesAleatorio() {
-    
+    let r = rand() * somaPesos;
+    for (let i = 0; i < pesosMes.length; i++) {
+        r -= pesosMes[i];
+        if (r <= 0) return meses[i];   
+    }
+    return meses[meses.length - 1];
 }
+
+function dataPedido() {
+    const m = mesAleatorio();
+    const ultimoDia = new Date(m.getFullYear(), m.getMonth() + 1, 0).getDate();
+    const d = new Date(m.getFullYear(), m.getMonth(), int(1, ultimoDia));
+    return d > hoje ? hoje : d;
+}
+
+const fmt = (d) => 
+    `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
+const produtos = [];
+let idProduto = 1;
+for (const [categoria,lista] of Object.entries(catalogo)) {
+    for (const [nome, preco] of lista) {
+        produtos.push({produto_id: idProduto++,nome,categoria,preco})
+    }
+}
+
+const clientes = [];
