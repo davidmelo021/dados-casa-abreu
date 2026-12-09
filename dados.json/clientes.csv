@@ -1,0 +1,501 @@
+﻿cliente_id,nome,email,cidade,uf,regiao,data_cadastro
+1,Gabriel Pereira,gabriel.pereira@exemplo.com,Brasília,DF,Centro-Oeste,2024-05-05
+2,Gabriel Almeida,gabriel.almeida@exemplo.com,Porto Alegre,RS,Sul,2024-10-25
+3,Maria Lima,maria.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-06-01
+4,João Lima,joao.lima@exemplo.com,São Paulo,SP,Sudeste,2024-10-02
+5,Julia Silva,julia.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-14
+6,Lucas Silva,lucas.silva@exemplo.com,São Paulo,SP,Sudeste,2024-06-17
+7,Pedro Oliveira,pedro.oliveira@exemplo.com,Recife,PE,Nordeste,2024-02-15
+8,Pedro Silva,pedro.silva@exemplo.com,Fortaleza,CE,Nordeste,2024-05-20
+9,Camila Pereira,,Manaus,AM,Norte,2024-12-04
+10,Lucas Gomes,lucas.gomes@exemplo.com,Brasília,DF,Centro-Oeste,2024-12-21
+11,Beatriz Souza,beatriz.souza@exemplo.com,Salvador,BA,Nordeste,2024-03-04
+12,Camila Pereira,camila.pereira@exemplo.com,Salvador,BA,Nordeste,2024-09-17
+13,Pedro Pereira,pedro.pereira@exemplo.com,Brasília,DF,Centro-Oeste,2024-04-28
+14,Julia Costa,julia.costa@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-04-09
+15,João Pereira,joao.pereira@exemplo.com,Brasília,DF,Centro-Oeste,2024-12-28
+16,Gabriel Costa,gabriel.costa@exemplo.com,Porto Alegre,RS,Sul,2024-11-19
+17,Gabriel Almeida,gabriel.almeida@exemplo.com,Curitiba,PR,Sul,2024-03-12
+18,Ana Silva,ana.silva@exemplo.com,Recife,PE,Nordeste,2024-05-25
+19,Gabriel Pereira,gabriel.pereira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2025-01-20
+20,Pedro Oliveira,pedro.oliveira@exemplo.com,São Paulo,SP,Sudeste,2024-11-28
+21,Maria Souza,maria.souza@exemplo.com,Salvador,BA,Nordeste,2024-10-12
+22,Gabriel Oliveira,gabriel.oliveira@exemplo.com,Curitiba,PR,Sul,2024-02-10
+23,Julia Lima,julia.lima@exemplo.com,Belo Horizonte,MG,Sudeste,2024-09-09
+24,Pedro Souza,pedro.souza@exemplo.com,Fortaleza,CE,Nordeste,2024-09-04
+25,Julia Costa,julia.costa@exemplo.com,Porto Alegre,RS,Sul,2024-09-20
+26,Lucas Souza,lucas.souza@exemplo.com,Brasília,DF,Centro-Oeste,2024-07-24
+27,Maria Gomes,maria.gomes@exemplo.com,Brasília,DF,Centro-Oeste,2024-11-11
+28,Lucas Almeida,lucas.almeida@exemplo.com,Brasília,DF,Centro-Oeste,2024-04-02
+29,Julia Gomes,julia.gomes@exemplo.com,Recife,PE,Nordeste,2024-01-23
+30,Rafael Lima,rafael.lima@exemplo.com,Curitiba,PR,Sul,2024-08-25
+31,Camila Gomes,camila.gomes@exemplo.com,Curitiba,PR,Sul,2024-03-05
+32,João Gomes,joao.gomes@exemplo.com,Recife,PE,Nordeste,2024-01-25
+33,Maria Costa,maria.costa@exemplo.com,Rio de Janeiro,RJ,Sudeste,2025-01-09
+34,Beatriz Ribeiro,beatriz.ribeiro@exemplo.com,Recife,PE,Nordeste,2024-11-19
+35,Lucas Pereira,lucas.pereira@exemplo.com,Porto Alegre,RS,Sul,2024-09-09
+36,Pedro Lima,pedro.lima@exemplo.com,Salvador,BA,Nordeste,2024-05-13
+37,Maria Fernandes,maria.fernandes@exemplo.com,São Paulo,SP,Sudeste,2024-02-13
+38,Rafael Silva,rafael.silva@exemplo.com,Curitiba,PR,Sul,2024-11-20
+39,Camila Ribeiro,camila.ribeiro@exemplo.com,Fortaleza,CE,Nordeste,2024-03-16
+40,Maria Silva,maria.silva@exemplo.com,São Paulo,SP,Sudeste,2025-01-08
+41,Julia Fernandes,julia.fernandes@exemplo.com,São Paulo,SP,Sudeste,2024-08-10
+42,Julia Costa,julia.costa@exemplo.com,Manaus,AM,Norte,2024-01-08
+43,Camila Gomes,camila.gomes@exemplo.com,Salvador,BA,Nordeste,2024-03-09
+44,Julia Gomes,julia.gomes@exemplo.com,Salvador,BA,Nordeste,2024-06-28
+45,Ana Gomes,ana.gomes@exemplo.com,Fortaleza,CE,Nordeste,2024-02-11
+46,Rafael Pereira,rafael.pereira@exemplo.com,Curitiba,PR,Sul,2024-07-24
+47,Gabriel Souza,gabriel.souza@exemplo.com,Belo Horizonte,MG,Sudeste,2024-01-14
+48,Beatriz Ribeiro,beatriz.ribeiro@exemplo.com,Recife,PE,Nordeste,2024-11-24
+49,Lucas Silva,lucas.silva@exemplo.com,Porto Alegre,RS,Sul,2024-02-19
+50,Gabriel Ribeiro,gabriel.ribeiro@exemplo.com,Salvador,BA,Nordeste,2025-01-05
+51,Ana Almeida,ana.almeida@exemplo.com,Brasília,DF,Centro-Oeste,2024-05-03
+52,Beatriz Costa,beatriz.costa@exemplo.com,Brasília,DF,Centro-Oeste,2024-05-26
+53,João Gomes,joao.gomes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-07-08
+54,Julia Pereira,julia.pereira@exemplo.com,Salvador,BA,Nordeste,2024-12-22
+55,Maria Silva,maria.silva@exemplo.com,São Paulo,SP,Sudeste,2024-09-07
+56,Julia Almeida,julia.almeida@exemplo.com,Curitiba,PR,Sul,2024-05-01
+57,Ana Costa,ana.costa@exemplo.com,Recife,PE,Nordeste,2024-07-04
+58,Lucas Almeida,lucas.almeida@exemplo.com,Recife,PE,Nordeste,2024-07-27
+59,Julia Gomes,julia.gomes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-03-07
+60,Gabriel Lima,gabriel.lima@exemplo.com,Belo Horizonte,MG,Sudeste,2024-02-15
+61,Camila Lima,camila.lima@exemplo.com,Belo Horizonte,MG,Sudeste,2025-01-10
+62,Pedro Almeida,pedro.almeida@exemplo.com,Porto Alegre,RS,Sul,2024-11-18
+63,Rafael Silva,rafael.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-01-06
+64,Gabriel Pereira,gabriel.pereira@exemplo.com,Fortaleza,CE,Nordeste,2024-11-28
+65,Pedro Lima,pedro.lima@exemplo.com,Recife,PE,Nordeste,2024-08-14
+66,João Almeida,joao.almeida@exemplo.com,Curitiba,PR,Sul,2024-08-08
+67,Gabriel Silva,gabriel.silva@exemplo.com,Manaus,AM,Norte,2024-04-19
+68,Julia Lima,julia.lima@exemplo.com,Porto Alegre,RS,Sul,2024-07-14
+69,João Ribeiro,joao.ribeiro@exemplo.com,São Paulo,SP,Sudeste,2024-05-06
+70,Camila Costa,camila.costa@exemplo.com,Fortaleza,CE,Nordeste,2024-02-13
+71,Lucas Pereira,lucas.pereira@exemplo.com,Porto Alegre,RS,Sul,2024-04-04
+72,Camila Almeida,camila.almeida@exemplo.com,Porto Alegre,RS,Sul,2025-01-26
+73,Lucas Gomes,lucas.gomes@exemplo.com,Salvador,BA,Nordeste,2024-06-24
+74,Camila Fernandes,camila.fernandes@exemplo.com,Brasília,DF,Centro-Oeste,2024-01-23
+75,Camila Silva,camila.silva@exemplo.com,Porto Alegre,RS,Sul,2024-02-20
+76,Rafael Pereira,rafael.pereira@exemplo.com,Manaus,AM,Norte,2024-05-08
+77,Beatriz Silva,beatriz.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-10-18
+78,Camila Pereira,camila.pereira@exemplo.com,Recife,PE,Nordeste,2024-04-01
+79,Pedro Lima,pedro.lima@exemplo.com,Brasília,DF,Centro-Oeste,2024-07-11
+80,Ana Pereira,ana.pereira@exemplo.com,Salvador,BA,Nordeste,2024-01-05
+81,Gabriel Ribeiro,gabriel.ribeiro@exemplo.com,Porto Alegre,RS,Sul,2024-06-24
+82,Maria Fernandes,maria.fernandes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-05-20
+83,Gabriel Almeida,gabriel.almeida@exemplo.com,Recife,PE,Nordeste,2025-01-02
+84,João Silva,joao.silva@exemplo.com,Salvador,BA,Nordeste,2025-01-21
+85,Lucas Almeida,lucas.almeida@exemplo.com,Curitiba,PR,Sul,2024-11-21
+86,Gabriel Lima,gabriel.lima@exemplo.com,Brasília,DF,Centro-Oeste,2024-06-12
+87,Julia Souza,julia.souza@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-04-21
+88,Camila Pereira,camila.pereira@exemplo.com,Salvador,BA,Nordeste,2024-09-19
+89,Gabriel Oliveira,gabriel.oliveira@exemplo.com,Manaus,AM,Norte,2024-07-26
+90,Ana Fernandes,ana.fernandes@exemplo.com,Salvador,BA,Nordeste,2024-01-01
+91,Camila Costa,camila.costa@exemplo.com,Manaus,AM,Norte,2024-11-27
+92,Ana Costa,ana.costa@exemplo.com,Belo Horizonte,MG,Sudeste,2024-01-18
+93,Ana Pereira,ana.pereira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-06-26
+94,Rafael Lima,rafael.lima@exemplo.com,Brasília,DF,Centro-Oeste,2024-08-18
+95,Gabriel Gomes,gabriel.gomes@exemplo.com,Porto Alegre,RS,Sul,2024-11-01
+96,Ana Silva,ana.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-05-08
+97,Gabriel Souza,gabriel.souza@exemplo.com,Recife,PE,Nordeste,2024-11-08
+98,Ana Gomes,ana.gomes@exemplo.com,Porto Alegre,RS,Sul,2024-03-03
+99,Rafael Almeida,rafael.almeida@exemplo.com,Manaus,AM,Norte,2024-07-05
+100,Beatriz Fernandes,beatriz.fernandes@exemplo.com,Porto Alegre,RS,Sul,2024-09-05
+101,Maria Silva,maria.silva@exemplo.com,Brasília,DF,Centro-Oeste,2024-12-15
+102,Camila Lima,camila.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-07-26
+103,Pedro Fernandes,pedro.fernandes@exemplo.com,Curitiba,PR,Sul,2024-04-16
+104,Ana Oliveira,ana.oliveira@exemplo.com,Fortaleza,CE,Nordeste,2024-02-25
+105,Lucas Lima,lucas.lima@exemplo.com,Recife,PE,Nordeste,2024-06-12
+106,Lucas Silva,lucas.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2025-01-04
+107,Julia Pereira,julia.pereira@exemplo.com,Curitiba,PR,Sul,2024-01-21
+108,Beatriz Costa,beatriz.costa@exemplo.com,Salvador,BA,Nordeste,2024-10-04
+109,Maria Fernandes,maria.fernandes@exemplo.com,São Paulo,SP,Sudeste,2024-04-17
+110,Rafael Souza,rafael.souza@exemplo.com,Brasília,DF,Centro-Oeste,2024-11-28
+111,João Oliveira,joao.oliveira@exemplo.com,São Paulo,SP,Sudeste,2024-09-14
+112,Camila Ribeiro,camila.ribeiro@exemplo.com,Belo Horizonte,MG,Sudeste,2024-12-06
+113,Camila Almeida,camila.almeida@exemplo.com,Brasília,DF,Centro-Oeste,2024-10-20
+114,Pedro Silva,pedro.silva@exemplo.com,Brasília,DF,Centro-Oeste,2024-02-27
+115,João Fernandes,joao.fernandes@exemplo.com,Fortaleza,CE,Nordeste,2024-05-03
+116,Beatriz Silva,beatriz.silva@exemplo.com,Brasília,DF,Centro-Oeste,2024-11-15
+117,Pedro Fernandes,pedro.fernandes@exemplo.com,Manaus,AM,Norte,2024-06-06
+118,João Fernandes,joao.fernandes@exemplo.com,Curitiba,PR,Sul,2024-01-27
+119,Ana Costa,ana.costa@exemplo.com,São Paulo,SP,Sudeste,2024-05-16
+120,Julia Silva,julia.silva@exemplo.com,Brasília,DF,Centro-Oeste,2024-05-18
+121,Pedro Pereira,pedro.pereira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-01-06
+122,Gabriel Lima,gabriel.lima@exemplo.com,Porto Alegre,RS,Sul,2024-08-10
+123,João Gomes,joao.gomes@exemplo.com,Fortaleza,CE,Nordeste,2024-05-25
+124,Beatriz Souza,beatriz.souza@exemplo.com,Porto Alegre,RS,Sul,2024-05-12
+125,Camila Pereira,camila.pereira@exemplo.com,Manaus,AM,Norte,2024-02-03
+126,Pedro Pereira,pedro.pereira@exemplo.com,Recife,PE,Nordeste,2024-09-21
+127,João Fernandes,joao.fernandes@exemplo.com,Recife,PE,Nordeste,2024-08-09
+128,Pedro Costa,pedro.costa@exemplo.com,São Paulo,SP,Sudeste,2024-04-05
+129,Beatriz Silva,beatriz.silva@exemplo.com,Recife,PE,Nordeste,2024-06-13
+130,Julia Oliveira,julia.oliveira@exemplo.com,Recife,PE,Nordeste,2024-02-21
+131,Ana Lima,ana.lima@exemplo.com,Manaus,AM,Norte,2024-10-12
+132,Gabriel Oliveira,gabriel.oliveira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-05-23
+133,Rafael Fernandes,rafael.fernandes@exemplo.com,Salvador,BA,Nordeste,2024-07-11
+134,João Gomes,joao.gomes@exemplo.com,São Paulo,SP,Sudeste,2024-12-21
+135,Maria Oliveira,maria.oliveira@exemplo.com,Manaus,AM,Norte,2024-07-21
+136,Pedro Almeida,pedro.almeida@exemplo.com,Curitiba,PR,Sul,2024-10-02
+137,Rafael Pereira,rafael.pereira@exemplo.com,Belo Horizonte,MG,Sudeste,2024-05-18
+138,Beatriz Gomes,beatriz.gomes@exemplo.com,Fortaleza,CE,Nordeste,2024-07-26
+139,Rafael Silva,rafael.silva@exemplo.com,Brasília,DF,Centro-Oeste,2024-04-24
+140,Rafael Oliveira,rafael.oliveira@exemplo.com,Salvador,BA,Nordeste,2024-02-12
+141,João Costa,joao.costa@exemplo.com,Manaus,AM,Norte,2024-01-16
+142,João Almeida,joao.almeida@exemplo.com,Belo Horizonte,MG,Sudeste,2024-10-28
+143,Ana Costa,ana.costa@exemplo.com,Belo Horizonte,MG,Sudeste,2024-02-28
+144,Beatriz Souza,beatriz.souza@exemplo.com,Salvador,BA,Nordeste,2024-08-17
+145,Lucas Pereira,lucas.pereira@exemplo.com,Fortaleza,CE,Nordeste,2024-11-20
+146,Maria Oliveira,maria.oliveira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-02-03
+147,Pedro Silva,pedro.silva@exemplo.com,Porto Alegre,RS,Sul,2025-01-23
+148,Gabriel Lima,gabriel.lima@exemplo.com,Salvador,BA,Nordeste,2024-03-28
+149,Rafael Ribeiro,rafael.ribeiro@exemplo.com,Salvador,BA,Nordeste,2024-12-08
+150,Lucas Souza,lucas.souza@exemplo.com,Belo Horizonte,MG,Sudeste,2024-05-21
+151,Lucas Almeida,lucas.almeida@exemplo.com,Manaus,AM,Norte,2024-04-24
+152,João Lima,joao.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-10-28
+153,Camila Costa,camila.costa@exemplo.com,Recife,PE,Nordeste,2025-01-09
+154,Camila Ribeiro,camila.ribeiro@exemplo.com,Recife,PE,Nordeste,2024-03-28
+155,Gabriel Fernandes,gabriel.fernandes@exemplo.com,Curitiba,PR,Sul,2024-06-02
+156,Beatriz Costa,beatriz.costa@exemplo.com,Fortaleza,CE,Nordeste,2024-11-22
+157,Maria Souza,maria.souza@exemplo.com,Manaus,AM,Norte,2024-01-10
+158,Beatriz Costa,beatriz.costa@exemplo.com,Curitiba,PR,Sul,2024-11-17
+159,Rafael Almeida,rafael.almeida@exemplo.com,Fortaleza,CE,Nordeste,2024-04-07
+160,Pedro Fernandes,pedro.fernandes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-06-24
+161,Camila Ribeiro,camila.ribeiro@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-11-15
+162,Rafael Silva,rafael.silva@exemplo.com,São Paulo,SP,Sudeste,2024-05-11
+163,Rafael Costa,rafael.costa@exemplo.com,São Paulo,SP,Sudeste,2025-01-06
+164,Rafael Oliveira,rafael.oliveira@exemplo.com,Porto Alegre,RS,Sul,2024-09-15
+165,Gabriel Pereira,gabriel.pereira@exemplo.com,Porto Alegre,RS,Sul,2024-01-15
+166,Julia Gomes,julia.gomes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-12-16
+167,Pedro Costa,pedro.costa@exemplo.com,Porto Alegre,RS,Sul,2024-08-10
+168,João Pereira,joao.pereira@exemplo.com,Recife,PE,Nordeste,2024-12-01
+169,Lucas Fernandes,lucas.fernandes@exemplo.com,Brasília,DF,Centro-Oeste,2024-05-12
+170,Camila Souza,camila.souza@exemplo.com,Fortaleza,CE,Nordeste,2024-03-15
+171,Gabriel Lima,gabriel.lima@exemplo.com,Belo Horizonte,MG,Sudeste,2024-07-07
+172,Maria Pereira,maria.pereira@exemplo.com,Curitiba,PR,Sul,2024-10-11
+173,Beatriz Silva,beatriz.silva@exemplo.com,Porto Alegre,RS,Sul,2024-03-19
+174,Julia Souza,julia.souza@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-07
+175,Beatriz Lima,beatriz.lima@exemplo.com,Porto Alegre,RS,Sul,2024-03-18
+176,Gabriel Fernandes,gabriel.fernandes@exemplo.com,Manaus,AM,Norte,2024-03-23
+177,Maria Souza,maria.souza@exemplo.com,Manaus,AM,Norte,2024-04-14
+178,Gabriel Almeida,gabriel.almeida@exemplo.com,Curitiba,PR,Sul,2024-08-28
+179,João Lima,joao.lima@exemplo.com,Manaus,AM,Norte,2024-10-03
+180,Pedro Almeida,pedro.almeida@exemplo.com,Brasília,DF,Centro-Oeste,2024-06-02
+181,Gabriel Oliveira,gabriel.oliveira@exemplo.com,Porto Alegre,RS,Sul,2024-03-21
+182,Maria Souza,maria.souza@exemplo.com,Porto Alegre,RS,Sul,2024-11-22
+183,Camila Gomes,camila.gomes@exemplo.com,Recife,PE,Nordeste,2024-10-05
+184,Beatriz Silva,beatriz.silva@exemplo.com,São Paulo,SP,Sudeste,2024-12-09
+185,João Ribeiro,joao.ribeiro@exemplo.com,Manaus,AM,Norte,2024-07-14
+186,Camila Lima,camila.lima@exemplo.com,São Paulo,SP,Sudeste,2024-11-03
+187,Beatriz Ribeiro,beatriz.ribeiro@exemplo.com,Curitiba,PR,Sul,2024-11-12
+188,Maria Pereira,maria.pereira@exemplo.com,Manaus,AM,Norte,2024-08-02
+189,Julia Fernandes,julia.fernandes@exemplo.com,Porto Alegre,RS,Sul,2024-08-12
+190,Gabriel Souza,gabriel.souza@exemplo.com,Manaus,AM,Norte,2024-01-18
+191,Gabriel Costa,gabriel.costa@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-05-26
+192,Maria Fernandes,maria.fernandes@exemplo.com,Curitiba,PR,Sul,2024-08-12
+193,Camila Ribeiro,camila.ribeiro@exemplo.com,Porto Alegre,RS,Sul,2025-01-05
+194,Julia Silva,julia.silva@exemplo.com,Recife,PE,Nordeste,2024-04-21
+195,Beatriz Almeida,beatriz.almeida@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-13
+196,Beatriz Lima,beatriz.lima@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-08-05
+197,Julia Fernandes,julia.fernandes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-11-21
+198,Maria Lima,maria.lima@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-01-27
+199,Lucas Pereira,lucas.pereira@exemplo.com,Belo Horizonte,MG,Sudeste,2024-10-09
+200,Maria Pereira,maria.pereira@exemplo.com,São Paulo,SP,Sudeste,2024-11-26
+201,Gabriel Fernandes,gabriel.fernandes@exemplo.com,Porto Alegre,RS,Sul,2024-04-16
+202,Pedro Souza,pedro.souza@exemplo.com,Manaus,AM,Norte,2024-03-22
+203,Ana Lima,ana.lima@exemplo.com,Recife,PE,Nordeste,2024-11-27
+204,Ana Almeida,ana.almeida@exemplo.com,Salvador,BA,Nordeste,2024-11-01
+205,Beatriz Souza,beatriz.souza@exemplo.com,Curitiba,PR,Sul,2024-09-06
+206,João Oliveira,joao.oliveira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-11-06
+207,Pedro Oliveira,pedro.oliveira@exemplo.com,Recife,PE,Nordeste,2024-11-25
+208,Maria Almeida,maria.almeida@exemplo.com,Salvador,BA,Nordeste,2024-12-23
+209,João Silva,joao.silva@exemplo.com,Manaus,AM,Norte,2024-04-11
+210,Ana Souza,ana.souza@exemplo.com,Brasília,DF,Centro-Oeste,2024-09-09
+211,Ana Souza,ana.souza@exemplo.com,Fortaleza,CE,Nordeste,2024-06-20
+212,Ana Pereira,ana.pereira@exemplo.com,Fortaleza,CE,Nordeste,2024-12-25
+213,Julia Lima,julia.lima@exemplo.com,Manaus,AM,Norte,2024-11-01
+214,Camila Almeida,camila.almeida@exemplo.com,Salvador,BA,Nordeste,2025-01-26
+215,João Fernandes,joao.fernandes@exemplo.com,Porto Alegre,RS,Sul,2024-11-19
+216,Maria Fernandes,maria.fernandes@exemplo.com,Brasília,DF,Centro-Oeste,2025-01-25
+217,Beatriz Fernandes,beatriz.fernandes@exemplo.com,Salvador,BA,Nordeste,2024-02-05
+218,Beatriz Costa,beatriz.costa@exemplo.com,Brasília,DF,Centro-Oeste,2024-02-15
+219,João Almeida,joao.almeida@exemplo.com,Manaus,AM,Norte,2025-01-21
+220,Gabriel Souza,gabriel.souza@exemplo.com,Fortaleza,CE,Nordeste,2024-09-18
+221,João Pereira,joao.pereira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-09-23
+222,João Souza,joao.souza@exemplo.com,Manaus,AM,Norte,2025-01-22
+223,Pedro Lima,pedro.lima@exemplo.com,Salvador,BA,Nordeste,2024-01-19
+224,Gabriel Pereira,gabriel.pereira@exemplo.com,São Paulo,SP,Sudeste,2024-05-27
+225,Camila Almeida,camila.almeida@exemplo.com,Belo Horizonte,MG,Sudeste,2025-01-16
+226,Beatriz Silva,beatriz.silva@exemplo.com,Brasília,DF,Centro-Oeste,2024-08-04
+227,Gabriel Ribeiro,gabriel.ribeiro@exemplo.com,Fortaleza,CE,Nordeste,2024-08-01
+228,Pedro Gomes,pedro.gomes@exemplo.com,Recife,PE,Nordeste,2024-05-05
+229,Rafael Ribeiro,rafael.ribeiro@exemplo.com,Belo Horizonte,MG,Sudeste,2024-02-17
+230,Gabriel Almeida,gabriel.almeida@exemplo.com,Belo Horizonte,MG,Sudeste,2024-06-09
+231,Pedro Lima,pedro.lima@exemplo.com,São Paulo,SP,Sudeste,2024-12-06
+232,Maria Ribeiro,maria.ribeiro@exemplo.com,Porto Alegre,RS,Sul,2024-09-02
+233,Beatriz Souza,beatriz.souza@exemplo.com,Fortaleza,CE,Nordeste,2024-03-04
+234,Lucas Oliveira,lucas.oliveira@exemplo.com,Fortaleza,CE,Nordeste,2024-09-02
+235,Beatriz Pereira,beatriz.pereira@exemplo.com,Manaus,AM,Norte,2024-06-23
+236,Gabriel Souza,gabriel.souza@exemplo.com,Brasília,DF,Centro-Oeste,2024-02-02
+237,Lucas Lima,lucas.lima@exemplo.com,Porto Alegre,RS,Sul,2024-10-15
+238,Pedro Costa,pedro.costa@exemplo.com,Brasília,DF,Centro-Oeste,2024-07-06
+239,Gabriel Gomes,gabriel.gomes@exemplo.com,Manaus,AM,Norte,2024-08-06
+240,Beatriz Ribeiro,beatriz.ribeiro@exemplo.com,Porto Alegre,RS,Sul,2024-02-08
+241,Camila Lima,camila.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-03-19
+242,Ana Costa,ana.costa@exemplo.com,Brasília,DF,Centro-Oeste,2024-12-11
+243,Beatriz Gomes,beatriz.gomes@exemplo.com,Porto Alegre,RS,Sul,2024-07-04
+244,Camila Fernandes,camila.fernandes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-03-02
+245,Gabriel Silva,gabriel.silva@exemplo.com,Manaus,AM,Norte,2024-11-02
+246,Camila Almeida,camila.almeida@exemplo.com,Belo Horizonte,MG,Sudeste,2025-01-01
+247,Rafael Fernandes,rafael.fernandes@exemplo.com,Curitiba,PR,Sul,2024-02-27
+248,Beatriz Silva,beatriz.silva@exemplo.com,Salvador,BA,Nordeste,2024-06-09
+249,Lucas Souza,lucas.souza@exemplo.com,Recife,PE,Nordeste,2024-03-19
+250,Gabriel Lima,gabriel.lima@exemplo.com,Salvador,BA,Nordeste,2024-12-06
+251,Maria Costa,maria.costa@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-02-12
+252,Lucas Almeida,lucas.almeida@exemplo.com,Brasília,DF,Centro-Oeste,2024-12-27
+253,Maria Pereira,maria.pereira@exemplo.com,Curitiba,PR,Sul,2024-07-19
+254,Gabriel Oliveira,gabriel.oliveira@exemplo.com,Porto Alegre,RS,Sul,2024-12-02
+255,Maria Fernandes,maria.fernandes@exemplo.com,Curitiba,PR,Sul,2024-10-17
+256,Maria Souza,maria.souza@exemplo.com,Belo Horizonte,MG,Sudeste,2024-04-19
+257,Ana Pereira,ana.pereira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-07
+258,Pedro Costa,pedro.costa@exemplo.com,Salvador,BA,Nordeste,2024-04-07
+259,Pedro Fernandes,pedro.fernandes@exemplo.com,Curitiba,PR,Sul,2024-11-06
+260,Ana Fernandes,ana.fernandes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-08-24
+261,Lucas Fernandes,lucas.fernandes@exemplo.com,São Paulo,SP,Sudeste,2024-05-18
+262,Camila Fernandes,camila.fernandes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-01-10
+263,João Fernandes,joao.fernandes@exemplo.com,Porto Alegre,RS,Sul,2024-12-20
+264,Rafael Gomes,rafael.gomes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-25
+265,Lucas Souza,lucas.souza@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-08-03
+266,João Gomes,joao.gomes@exemplo.com,Curitiba,PR,Sul,2024-12-27
+267,Maria Costa,maria.costa@exemplo.com,Recife,PE,Nordeste,2025-01-19
+268,Julia Costa,,Fortaleza,CE,Nordeste,2024-10-16
+269,Lucas Ribeiro,lucas.ribeiro@exemplo.com,Manaus,AM,Norte,2025-01-18
+270,Gabriel Souza,gabriel.souza@exemplo.com,Salvador,BA,Nordeste,2025-01-20
+271,Camila Fernandes,camila.fernandes@exemplo.com,Recife,PE,Nordeste,2024-06-06
+272,Ana Gomes,ana.gomes@exemplo.com,Salvador,BA,Nordeste,2024-09-08
+273,Camila Pereira,camila.pereira@exemplo.com,Salvador,BA,Nordeste,2024-04-01
+274,Maria Almeida,maria.almeida@exemplo.com,Salvador,BA,Nordeste,2024-02-11
+275,João Pereira,,Belo Horizonte,MG,Sudeste,2024-03-14
+276,Lucas Costa,lucas.costa@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-15
+277,Ana Almeida,ana.almeida@exemplo.com,São Paulo,SP,Sudeste,2024-04-02
+278,Maria Ribeiro,maria.ribeiro@exemplo.com,Salvador,BA,Nordeste,2024-09-25
+279,Beatriz Lima,beatriz.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-06-05
+280,João Gomes,joao.gomes@exemplo.com,Manaus,AM,Norte,2025-01-07
+281,Camila Almeida,camila.almeida@exemplo.com,Curitiba,PR,Sul,2024-10-28
+282,João Oliveira,joao.oliveira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-06-02
+283,Julia Oliveira,julia.oliveira@exemplo.com,Fortaleza,CE,Nordeste,2024-06-25
+284,Lucas Oliveira,lucas.oliveira@exemplo.com,São Paulo,SP,Sudeste,2024-07-21
+285,Rafael Lima,rafael.lima@exemplo.com,Manaus,AM,Norte,2024-04-24
+286,Gabriel Lima,gabriel.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-07-24
+287,Lucas Souza,lucas.souza@exemplo.com,Manaus,AM,Norte,2025-01-18
+288,Camila Pereira,camila.pereira@exemplo.com,Belo Horizonte,MG,Sudeste,2024-11-02
+289,João Almeida,joao.almeida@exemplo.com,Fortaleza,CE,Nordeste,2024-09-14
+290,Gabriel Souza,gabriel.souza@exemplo.com,Rio de Janeiro,RJ,Sudeste,2025-01-04
+291,Beatriz Silva,beatriz.silva@exemplo.com,Brasília,DF,Centro-Oeste,2024-09-25
+292,Julia Pereira,julia.pereira@exemplo.com,Manaus,AM,Norte,2024-11-25
+293,João Pereira,joao.pereira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-01-02
+294,Julia Almeida,julia.almeida@exemplo.com,Manaus,AM,Norte,2024-09-16
+295,João Gomes,joao.gomes@exemplo.com,Recife,PE,Nordeste,2024-06-27
+296,Rafael Lima,rafael.lima@exemplo.com,São Paulo,SP,Sudeste,2024-12-11
+297,Lucas Gomes,lucas.gomes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-09-05
+298,Lucas Ribeiro,lucas.ribeiro@exemplo.com,Recife,PE,Nordeste,2024-02-14
+299,Julia Costa,julia.costa@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-10
+300,Camila Gomes,camila.gomes@exemplo.com,São Paulo,SP,Sudeste,2024-01-25
+301,Lucas Lima,lucas.lima@exemplo.com,Salvador,BA,Nordeste,2024-11-26
+302,Rafael Ribeiro,rafael.ribeiro@exemplo.com,Manaus,AM,Norte,2025-01-14
+303,Beatriz Costa,beatriz.costa@exemplo.com,Brasília,DF,Centro-Oeste,2024-10-18
+304,Camila Almeida,camila.almeida@exemplo.com,Fortaleza,CE,Nordeste,2024-05-19
+305,Gabriel Fernandes,gabriel.fernandes@exemplo.com,São Paulo,SP,Sudeste,2024-10-20
+306,Gabriel Ribeiro,gabriel.ribeiro@exemplo.com,São Paulo,SP,Sudeste,2024-09-28
+307,Maria Gomes,maria.gomes@exemplo.com,Manaus,AM,Norte,2024-07-10
+308,Gabriel Gomes,gabriel.gomes@exemplo.com,Brasília,DF,Centro-Oeste,2024-01-26
+309,Julia Almeida,julia.almeida@exemplo.com,Porto Alegre,RS,Sul,2024-12-24
+310,Pedro Ribeiro,pedro.ribeiro@exemplo.com,São Paulo,SP,Sudeste,2025-01-20
+311,João Almeida,joao.almeida@exemplo.com,Recife,PE,Nordeste,2024-05-20
+312,Ana Souza,ana.souza@exemplo.com,Brasília,DF,Centro-Oeste,2024-07-04
+313,João Oliveira,joao.oliveira@exemplo.com,São Paulo,SP,Sudeste,2024-08-05
+314,Beatriz Silva,beatriz.silva@exemplo.com,Manaus,AM,Norte,2024-02-16
+315,Pedro Almeida,pedro.almeida@exemplo.com,Recife,PE,Nordeste,2024-06-10
+316,Julia Almeida,julia.almeida@exemplo.com,Curitiba,PR,Sul,2024-04-09
+317,Camila Gomes,camila.gomes@exemplo.com,Manaus,AM,Norte,2024-12-01
+318,João Gomes,joao.gomes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-01-20
+319,Gabriel Almeida,gabriel.almeida@exemplo.com,Porto Alegre,RS,Sul,2024-01-04
+320,Beatriz Lima,beatriz.lima@exemplo.com,Recife,PE,Nordeste,2024-05-03
+321,Gabriel Fernandes,gabriel.fernandes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-12-10
+322,Lucas Silva,lucas.silva@exemplo.com,Manaus,AM,Norte,2024-06-21
+323,Rafael Lima,rafael.lima@exemplo.com,Belo Horizonte,MG,Sudeste,2025-01-03
+324,Lucas Pereira,lucas.pereira@exemplo.com,Curitiba,PR,Sul,2024-08-17
+325,Maria Souza,maria.souza@exemplo.com,Belo Horizonte,MG,Sudeste,2024-10-06
+326,Maria Oliveira,maria.oliveira@exemplo.com,Belo Horizonte,MG,Sudeste,2024-10-28
+327,Maria Pereira,maria.pereira@exemplo.com,Belo Horizonte,MG,Sudeste,2024-10-17
+328,Julia Almeida,julia.almeida@exemplo.com,São Paulo,SP,Sudeste,2024-10-23
+329,Pedro Gomes,pedro.gomes@exemplo.com,Brasília,DF,Centro-Oeste,2024-08-25
+330,Beatriz Lima,beatriz.lima@exemplo.com,São Paulo,SP,Sudeste,2024-09-25
+331,Julia Fernandes,julia.fernandes@exemplo.com,Curitiba,PR,Sul,2024-07-15
+332,Beatriz Almeida,beatriz.almeida@exemplo.com,São Paulo,SP,Sudeste,2025-01-21
+333,Gabriel Souza,gabriel.souza@exemplo.com,Belo Horizonte,MG,Sudeste,2024-03-11
+334,Ana Pereira,ana.pereira@exemplo.com,São Paulo,SP,Sudeste,2025-01-21
+335,João Gomes,joao.gomes@exemplo.com,Curitiba,PR,Sul,2024-06-03
+336,Camila Lima,camila.lima@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-04-09
+337,João Oliveira,joao.oliveira@exemplo.com,Fortaleza,CE,Nordeste,2025-01-26
+338,Pedro Fernandes,pedro.fernandes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-11-09
+339,Pedro Ribeiro,pedro.ribeiro@exemplo.com,Porto Alegre,RS,Sul,2024-07-05
+340,Rafael Fernandes,rafael.fernandes@exemplo.com,Brasília,DF,Centro-Oeste,2024-12-08
+341,Maria Silva,maria.silva@exemplo.com,Porto Alegre,RS,Sul,2024-03-17
+342,Rafael Lima,rafael.lima@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-09-09
+343,Gabriel Souza,,Manaus,AM,Norte,2024-09-09
+344,Rafael Oliveira,rafael.oliveira@exemplo.com,Curitiba,PR,Sul,2024-04-02
+345,Ana Silva,ana.silva@exemplo.com,Salvador,BA,Nordeste,2024-04-11
+346,Julia Almeida,julia.almeida@exemplo.com,Recife,PE,Nordeste,2024-10-23
+347,Rafael Ribeiro,rafael.ribeiro@exemplo.com,Belo Horizonte,MG,Sudeste,2024-10-25
+348,João Fernandes,joao.fernandes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-08-06
+349,Gabriel Gomes,gabriel.gomes@exemplo.com,Curitiba,PR,Sul,2024-05-18
+350,Beatriz Silva,beatriz.silva@exemplo.com,Brasília,DF,Centro-Oeste,2024-07-08
+351,Julia Silva,julia.silva@exemplo.com,Belo Horizonte,MG,Sudeste,2024-05-10
+352,Lucas Pereira,lucas.pereira@exemplo.com,Brasília,DF,Centro-Oeste,2024-08-12
+353,Rafael Silva,rafael.silva@exemplo.com,São Paulo,SP,Sudeste,2024-07-24
+354,Rafael Silva,rafael.silva@exemplo.com,Porto Alegre,RS,Sul,2024-01-02
+355,Pedro Gomes,pedro.gomes@exemplo.com,Manaus,AM,Norte,2024-03-15
+356,Maria Oliveira,,Belo Horizonte,MG,Sudeste,2024-02-21
+357,Julia Costa,julia.costa@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-11-22
+358,Camila Silva,camila.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-05-05
+359,Rafael Silva,rafael.silva@exemplo.com,São Paulo,SP,Sudeste,2024-05-24
+360,Ana Ribeiro,ana.ribeiro@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-08-03
+361,Gabriel Souza,gabriel.souza@exemplo.com,Brasília,DF,Centro-Oeste,2024-12-10
+362,Julia Souza,julia.souza@exemplo.com,Fortaleza,CE,Nordeste,2024-03-04
+363,Ana Ribeiro,ana.ribeiro@exemplo.com,Brasília,DF,Centro-Oeste,2024-10-10
+364,Camila Fernandes,camila.fernandes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-01-22
+365,Maria Silva,maria.silva@exemplo.com,São Paulo,SP,Sudeste,2024-12-28
+366,Rafael Ribeiro,rafael.ribeiro@exemplo.com,Manaus,AM,Norte,2024-07-04
+367,Rafael Lima,rafael.lima@exemplo.com,Curitiba,PR,Sul,2024-05-03
+368,Ana Ribeiro,ana.ribeiro@exemplo.com,Curitiba,PR,Sul,2024-11-25
+369,João Gomes,joao.gomes@exemplo.com,São Paulo,SP,Sudeste,2025-01-02
+370,João Fernandes,joao.fernandes@exemplo.com,Recife,PE,Nordeste,2024-06-19
+371,João Costa,joao.costa@exemplo.com,Fortaleza,CE,Nordeste,2024-03-27
+372,Pedro Gomes,pedro.gomes@exemplo.com,Salvador,BA,Nordeste,2024-04-15
+373,Maria Souza,maria.souza@exemplo.com,Fortaleza,CE,Nordeste,2024-01-11
+374,Maria Silva,maria.silva@exemplo.com,Belo Horizonte,MG,Sudeste,2025-01-18
+375,Julia Ribeiro,julia.ribeiro@exemplo.com,Salvador,BA,Nordeste,2024-04-13
+376,Ana Ribeiro,ana.ribeiro@exemplo.com,Salvador,BA,Nordeste,2024-09-20
+377,Rafael Costa,rafael.costa@exemplo.com,Recife,PE,Nordeste,2024-01-13
+378,Camila Oliveira,camila.oliveira@exemplo.com,Curitiba,PR,Sul,2024-05-15
+379,Beatriz Costa,beatriz.costa@exemplo.com,Manaus,AM,Norte,2024-05-21
+380,João Oliveira,joao.oliveira@exemplo.com,Belo Horizonte,MG,Sudeste,2025-01-19
+381,Lucas Costa,lucas.costa@exemplo.com,Recife,PE,Nordeste,2024-02-25
+382,Rafael Oliveira,rafael.oliveira@exemplo.com,Fortaleza,CE,Nordeste,2024-10-28
+383,Gabriel Almeida,gabriel.almeida@exemplo.com,Belo Horizonte,MG,Sudeste,2024-07-17
+384,João Gomes,joao.gomes@exemplo.com,Porto Alegre,RS,Sul,2024-06-10
+385,Maria Costa,,Curitiba,PR,Sul,2024-07-25
+386,Ana Costa,ana.costa@exemplo.com,Porto Alegre,RS,Sul,2024-06-17
+387,Rafael Oliveira,rafael.oliveira@exemplo.com,São Paulo,SP,Sudeste,2024-10-22
+388,Pedro Pereira,pedro.pereira@exemplo.com,Brasília,DF,Centro-Oeste,2024-05-26
+389,Rafael Gomes,rafael.gomes@exemplo.com,Manaus,AM,Norte,2024-12-04
+390,Beatriz Oliveira,beatriz.oliveira@exemplo.com,Manaus,AM,Norte,2024-02-01
+391,Ana Oliveira,ana.oliveira@exemplo.com,São Paulo,SP,Sudeste,2024-07-15
+392,Ana Oliveira,ana.oliveira@exemplo.com,Manaus,AM,Norte,2024-03-23
+393,Gabriel Lima,gabriel.lima@exemplo.com,Belo Horizonte,MG,Sudeste,2024-03-21
+394,Beatriz Lima,beatriz.lima@exemplo.com,Recife,PE,Nordeste,2024-05-13
+395,Rafael Lima,rafael.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-08-21
+396,Ana Souza,ana.souza@exemplo.com,Porto Alegre,RS,Sul,2024-08-04
+397,Julia Pereira,julia.pereira@exemplo.com,Fortaleza,CE,Nordeste,2025-01-22
+398,Gabriel Fernandes,gabriel.fernandes@exemplo.com,Fortaleza,CE,Nordeste,2024-02-19
+399,Ana Costa,ana.costa@exemplo.com,Porto Alegre,RS,Sul,2024-07-24
+400,Ana Oliveira,ana.oliveira@exemplo.com,Brasília,DF,Centro-Oeste,2024-03-01
+401,Gabriel Pereira,gabriel.pereira@exemplo.com,Manaus,AM,Norte,2024-10-28
+402,Lucas Pereira,lucas.pereira@exemplo.com,Porto Alegre,RS,Sul,2024-07-09
+403,Ana Ribeiro,ana.ribeiro@exemplo.com,São Paulo,SP,Sudeste,2024-11-18
+404,Lucas Souza,lucas.souza@exemplo.com,São Paulo,SP,Sudeste,2025-01-21
+405,Maria Lima,maria.lima@exemplo.com,Manaus,AM,Norte,2024-01-15
+406,Rafael Pereira,rafael.pereira@exemplo.com,Brasília,DF,Centro-Oeste,2024-11-17
+407,Camila Ribeiro,camila.ribeiro@exemplo.com,São Paulo,SP,Sudeste,2024-10-18
+408,João Pereira,joao.pereira@exemplo.com,Manaus,AM,Norte,2024-12-21
+409,João Ribeiro,joao.ribeiro@exemplo.com,Belo Horizonte,MG,Sudeste,2024-04-27
+410,Ana Oliveira,ana.oliveira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-06-17
+411,Pedro Costa,pedro.costa@exemplo.com,Fortaleza,CE,Nordeste,2024-07-27
+412,Rafael Fernandes,rafael.fernandes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-10-13
+413,Julia Oliveira,julia.oliveira@exemplo.com,Porto Alegre,RS,Sul,2024-09-09
+414,Maria Ribeiro,maria.ribeiro@exemplo.com,Porto Alegre,RS,Sul,2024-07-17
+415,Pedro Almeida,pedro.almeida@exemplo.com,Salvador,BA,Nordeste,2024-01-24
+416,Beatriz Fernandes,beatriz.fernandes@exemplo.com,Fortaleza,CE,Nordeste,2024-08-10
+417,Julia Lima,julia.lima@exemplo.com,Curitiba,PR,Sul,2024-08-09
+418,Ana Souza,ana.souza@exemplo.com,Belo Horizonte,MG,Sudeste,2025-01-26
+419,Camila Ribeiro,camila.ribeiro@exemplo.com,Manaus,AM,Norte,2024-09-09
+420,Beatriz Pereira,beatriz.pereira@exemplo.com,Brasília,DF,Centro-Oeste,2025-01-05
+421,Gabriel Fernandes,gabriel.fernandes@exemplo.com,Fortaleza,CE,Nordeste,2024-07-18
+422,Maria Pereira,maria.pereira@exemplo.com,São Paulo,SP,Sudeste,2025-01-26
+423,Camila Costa,camila.costa@exemplo.com,Brasília,DF,Centro-Oeste,2024-02-02
+424,João Gomes,joao.gomes@exemplo.com,Recife,PE,Nordeste,2024-06-25
+425,Lucas Gomes,lucas.gomes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-03-01
+426,Ana Oliveira,ana.oliveira@exemplo.com,Recife,PE,Nordeste,2024-10-22
+427,Lucas Lima,lucas.lima@exemplo.com,Belo Horizonte,MG,Sudeste,2024-10-05
+428,Maria Souza,maria.souza@exemplo.com,Recife,PE,Nordeste,2024-03-18
+429,Beatriz Souza,beatriz.souza@exemplo.com,Salvador,BA,Nordeste,2024-10-04
+430,Lucas Ribeiro,lucas.ribeiro@exemplo.com,São Paulo,SP,Sudeste,2024-06-07
+431,Rafael Costa,rafael.costa@exemplo.com,Recife,PE,Nordeste,2024-08-03
+432,Lucas Gomes,lucas.gomes@exemplo.com,Recife,PE,Nordeste,2024-09-15
+433,Pedro Gomes,pedro.gomes@exemplo.com,Recife,PE,Nordeste,2024-06-11
+434,Ana Oliveira,ana.oliveira@exemplo.com,Porto Alegre,RS,Sul,2024-01-15
+435,Beatriz Oliveira,beatriz.oliveira@exemplo.com,São Paulo,SP,Sudeste,2024-04-23
+436,Beatriz Silva,beatriz.silva@exemplo.com,São Paulo,SP,Sudeste,2024-01-27
+437,Pedro Silva,pedro.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-11-11
+438,Beatriz Oliveira,,São Paulo,SP,Sudeste,2024-01-13
+439,Pedro Silva,pedro.silva@exemplo.com,Fortaleza,CE,Nordeste,2024-02-18
+440,Gabriel Gomes,gabriel.gomes@exemplo.com,Curitiba,PR,Sul,2025-01-24
+441,João Gomes,joao.gomes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-11-17
+442,Beatriz Oliveira,beatriz.oliveira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-01-21
+443,Lucas Souza,lucas.souza@exemplo.com,Salvador,BA,Nordeste,2024-04-25
+444,Rafael Gomes,rafael.gomes@exemplo.com,Brasília,DF,Centro-Oeste,2024-04-26
+445,Lucas Pereira,lucas.pereira@exemplo.com,Belo Horizonte,MG,Sudeste,2024-01-06
+446,Ana Lima,ana.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-05-03
+447,Lucas Souza,lucas.souza@exemplo.com,Porto Alegre,RS,Sul,2024-08-03
+448,Gabriel Gomes,gabriel.gomes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-09-26
+449,Julia Pereira,julia.pereira@exemplo.com,Curitiba,PR,Sul,2024-10-04
+450,Julia Lima,julia.lima@exemplo.com,Salvador,BA,Nordeste,2024-11-27
+451,Ana Fernandes,ana.fernandes@exemplo.com,Manaus,AM,Norte,2024-06-14
+452,Ana Pereira,ana.pereira@exemplo.com,Recife,PE,Nordeste,2024-09-07
+453,Beatriz Pereira,,Salvador,BA,Nordeste,2024-08-15
+454,Julia Silva,julia.silva@exemplo.com,Curitiba,PR,Sul,2024-09-13
+455,Gabriel Lima,,Recife,PE,Nordeste,2024-12-11
+456,Lucas Fernandes,lucas.fernandes@exemplo.com,Manaus,AM,Norte,2024-09-22
+457,Pedro Fernandes,pedro.fernandes@exemplo.com,Salvador,BA,Nordeste,2024-11-22
+458,João Oliveira,joao.oliveira@exemplo.com,Recife,PE,Nordeste,2025-01-12
+459,Maria Pereira,maria.pereira@exemplo.com,São Paulo,SP,Sudeste,2024-03-25
+460,Rafael Lima,rafael.lima@exemplo.com,Manaus,AM,Norte,2024-02-09
+461,Pedro Silva,pedro.silva@exemplo.com,Recife,PE,Nordeste,2024-09-15
+462,Ana Ribeiro,ana.ribeiro@exemplo.com,Curitiba,PR,Sul,2024-09-17
+463,Gabriel Oliveira,gabriel.oliveira@exemplo.com,Manaus,AM,Norte,2024-05-03
+464,Ana Fernandes,ana.fernandes@exemplo.com,Porto Alegre,RS,Sul,2024-10-05
+465,João Costa,joao.costa@exemplo.com,Belo Horizonte,MG,Sudeste,2024-01-09
+466,Ana Oliveira,ana.oliveira@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-09-17
+467,Julia Almeida,julia.almeida@exemplo.com,Brasília,DF,Centro-Oeste,2024-10-02
+468,Julia Lima,julia.lima@exemplo.com,Fortaleza,CE,Nordeste,2024-02-18
+469,Julia Ribeiro,julia.ribeiro@exemplo.com,São Paulo,SP,Sudeste,2024-06-25
+470,Maria Gomes,maria.gomes@exemplo.com,Porto Alegre,RS,Sul,2024-11-15
+471,Camila Gomes,camila.gomes@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-02-11
+472,Julia Fernandes,julia.fernandes@exemplo.com,Manaus,AM,Norte,2024-06-05
+473,Gabriel Pereira,gabriel.pereira@exemplo.com,São Paulo,SP,Sudeste,2024-03-09
+474,Ana Gomes,ana.gomes@exemplo.com,Belo Horizonte,MG,Sudeste,2024-02-28
+475,Pedro Souza,pedro.souza@exemplo.com,São Paulo,SP,Sudeste,2024-05-26
+476,Beatriz Fernandes,beatriz.fernandes@exemplo.com,São Paulo,SP,Sudeste,2024-10-13
+477,Lucas Fernandes,lucas.fernandes@exemplo.com,Porto Alegre,RS,Sul,2024-04-04
+478,João Silva,joao.silva@exemplo.com,Salvador,BA,Nordeste,2025-01-06
+479,Camila Almeida,camila.almeida@exemplo.com,Brasília,DF,Centro-Oeste,2024-08-20
+480,Gabriel Lima,gabriel.lima@exemplo.com,Porto Alegre,RS,Sul,2024-06-25
+481,Julia Ribeiro,julia.ribeiro@exemplo.com,Manaus,AM,Norte,2025-01-02
+482,Gabriel Lima,gabriel.lima@exemplo.com,Brasília,DF,Centro-Oeste,2025-01-05
+483,Lucas Costa,lucas.costa@exemplo.com,Belo Horizonte,MG,Sudeste,2024-09-20
+484,Julia Ribeiro,julia.ribeiro@exemplo.com,Brasília,DF,Centro-Oeste,2024-04-09
+485,Maria Souza,maria.souza@exemplo.com,Belo Horizonte,MG,Sudeste,2024-10-16
+486,Gabriel Almeida,gabriel.almeida@exemplo.com,Fortaleza,CE,Nordeste,2024-07-15
+487,Lucas Lima,lucas.lima@exemplo.com,Manaus,AM,Norte,2024-04-11
+488,Maria Ribeiro,maria.ribeiro@exemplo.com,Curitiba,PR,Sul,2024-12-06
+489,João Pereira,joao.pereira@exemplo.com,Fortaleza,CE,Nordeste,2024-07-17
+490,Camila Gomes,camila.gomes@exemplo.com,Curitiba,PR,Sul,2024-02-27
+491,Maria Lima,maria.lima@exemplo.com,Belo Horizonte,MG,Sudeste,2024-03-10
+492,Camila Costa,camila.costa@exemplo.com,Porto Alegre,RS,Sul,2024-11-16
+493,Pedro Silva,pedro.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-06
+494,Gabriel Pereira,gabriel.pereira@exemplo.com,Curitiba,PR,Sul,2024-09-24
+495,Gabriel Gomes,gabriel.gomes@exemplo.com,Brasília,DF,Centro-Oeste,2024-02-01
+496,Beatriz Almeida,beatriz.almeida@exemplo.com,Brasília,DF,Centro-Oeste,2024-11-16
+497,Camila Costa,camila.costa@exemplo.com,Curitiba,PR,Sul,2024-09-01
+498,Pedro Silva,pedro.silva@exemplo.com,Rio de Janeiro,RJ,Sudeste,2024-03-11
+499,Maria Souza,maria.souza@exemplo.com,Salvador,BA,Nordeste,2024-09-21
+500,Beatriz Souza,beatriz.souza@exemplo.com,Belo Horizonte,MG,Sudeste,2024-07-05
